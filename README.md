@@ -6,18 +6,6 @@
 - 🌱 I am actively pursuing opportunities for professional growth and expanding my technical skills!
 - ✨ My career aspiration is to attain excellence as a software engineer with machine learning skills!
 
-## ✅ 2024 To-Do Lists
-
-- [x] Publish a Proceeding Article
-- [x] Publish a Journal Paper
-- [x] Initiate Open-source Contribution
-- [x] Complete System Design Interview – An Insider’s Guide -- Book by Alex Xu
-- [x] Complete Master's Degree in Robotics and AI Engineering
-
-## ✅ 2025 To-Do Lists
-
-- [ ] Open Startup!
-
 ## 🔧 Technologies & Tools
 
 ![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=2bbc8a)
